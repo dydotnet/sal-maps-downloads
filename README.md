@@ -1,9 +1,11 @@
 # Sal Maps — Official APK
 
-Latest version: **1.0.3** (Android version code 4).
+Latest version: **1.0.4** (Android version code 5).
 
-[Download Sal Maps APK](https://raw.githubusercontent.com/dydotnet/sal-maps-downloads/main/apk/Sal-Maps-4.apk)
+[Download Sal Maps APK](https://raw.githubusercontent.com/dydotnet/sal-maps-downloads/main/apk/Sal-Maps-5.apk)
 
 In Sal Maps, use the Update button for future releases. Android requires confirmation before installing. Source code remains private.
 
-SHA-256: `30daaa53e59b83f2085ab2ef4ee2450d3a33ffbc4655ec0cbe8ece0a8fcf02e0`
+Offline Cambodia place database: [ODbL dataset](data/places-kh.json) · [attribution](data/README.md).
+
+SHA-256: `ccfcbbbf2f2dce576e8da690857098456cabac8e1816dffa1b2a4f78db898560`
