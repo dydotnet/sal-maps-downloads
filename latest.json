@@ -1,8 +1,8 @@
 {
   "packageName": "com.salmaps.driver",
-  "versionCode": 31,
-  "versionName": "1.0.30",
-  "sha256": "d99afc0713c2086ad6c6f078a97fa784ee41756aff690951fbbe434e65c351d9",
+  "versionCode": 32,
+  "versionName": "1.0.31",
+  "sha256": "18b651cf68726611301d305d0c19057be16d0d651bd88b545f148fea69c3b46f",
   "size": 1575649,
   "signerSha256": "4ab13ca98e5b9618d0a01f59ed52160270279f022f9ee1b694216567b0ff75d5"
 }
